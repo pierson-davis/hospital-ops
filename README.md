@@ -2,6 +2,8 @@
 
 A client-side study application for hospital operations and healthcare administration. It combines structured lessons with active-recall practice questions, spaced-repetition review, and full-length weighted practice exams. Everything runs in the browser. There is no backend, no account, and no data leaves the device.
 
+Live demo: https://pierson-davis.github.io/hospital-ops/
+
 ## What it covers
 
 The curriculum is organized into 7 domains, each weighted to reflect its share of a full practice exam:
