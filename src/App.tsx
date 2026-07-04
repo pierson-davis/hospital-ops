@@ -12,7 +12,7 @@ import { SettingsPage } from './pages/SettingsPage';
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <Routes>
         {/* Lesson runs full-screen (no shell) */}
         <Route path="/study/:domainId/:topicId/lesson" element={<LessonPage />} />

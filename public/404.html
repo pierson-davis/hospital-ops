@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Hospital Operations Training</title>
+    <script type="text/javascript">
+      // GitHub Pages SPA fallback. Pages returns this 404 page for any path it
+      // does not have a file for (every client-side route). We encode the
+      // requested path into a query string and bounce to the app root, where the
+      // decode snippet in index.html restores the real URL for React Router.
+      // pathSegmentsToKeep = 1 keeps the '/hospital-ops' project-page prefix.
+      var pathSegmentsToKeep = 1;
+      var l = window.location;
+      l.replace(
+        l.protocol +
+          '//' +
+          l.hostname +
+          (l.port ? ':' + l.port : '') +
+          l.pathname
+            .split('/')
+            .slice(0, 1 + pathSegmentsToKeep)
+            .join('/') +
+          '/?/' +
+          l.pathname
+            .slice(1)
+            .split('/')
+            .slice(pathSegmentsToKeep)
+            .join('/')
+            .replace(/&/g, '~and~') +
+          (l.search ? '&' + l.search.slice(1).replace(/&/g, '~and~') : '') +
+          l.hash
+      );
+    </script>
+  </head>
+  <body></body>
+</html>
